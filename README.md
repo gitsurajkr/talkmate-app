@@ -14,9 +14,9 @@ All versions: [Releases](https://github.com/gitsurajkr/talkmate-app/releases)
 ## What it does
 
 - 🎙️ **Just talk** — no buttons to press. Stop speaking for a moment and your friend answers.
-- 💬 **A friend, not a teacher** — you choose her name. She talks about your day, food, family, shopping or anything.
-- ✏️ **Gentle help** — if you make a mistake, she shows a better way to say it. No red marks.
-- 🇮🇳 **Stuck on a word?** Say it in Hindi (or your language) and she tells you the English.
+- 💬 **A friend, not a teacher** — you choose their name. They talk about your day, food, family, shopping, or any topic you type.
+- ✏️ **Gentle help** — if you make a mistake, they show a better way to say it. No red marks.
+- 🇮🇳 **Stuck on a word?** Say it in Hindi (or your language) and they tell you the English.
 - 🔁 **Hear it again** — replay any sentence, or turn on Slow voice.
 - 🗂️ **Saved chats and a daily streak** to keep you going.
 
